@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CodeAlpha_URLShortener
 
 Backend Task 1 for the CodeAlpha Backend Development internship: a URL shortener built with Flask and SQLite.
@@ -28,3 +29,7 @@ curl -X POST http://127.0.0.1:5000/api/shorten \
 curl -i http://127.0.0.1:5000/aB3xYz        # 302 redirect
 curl http://127.0.0.1:5000/api/stats/aB3xYz
 ```
+=======
+# Event-Registration-System
+A web-based Event Registration System built using Django/Express.js that allows users to explore events, view event details, register for events, and manage their registrations. Includes backend APIs, database integration, and optional authentication and admin management for event organizers.
+>>>>>>> b2727eca578298936da84724fd1048a5fdcd4fc4
